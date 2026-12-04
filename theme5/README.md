@@ -47,6 +47,12 @@ SQLite-3.54 database.db-> .quit
 
 - `INSERT INTO`文でデータを追加し，`SELECT`文で検索すること．
 
+- INSERT INTO "テーブル名" (項目名)：テータ追加
+- VALUEで各値を入れていく。'(シングルクオーテーション)を使わないとエラーが起きることがある。
+- SELECT * FROM userdata;：usserdataというテーブルから*(全てのデータ)を選択して表示
+
+<img width="347" height="167" alt="image" src="https://github.com/user-attachments/assets/5cb871c3-fd86-45cf-ad3d-6d2955b5b3e8" />
+
 
 ---
 
