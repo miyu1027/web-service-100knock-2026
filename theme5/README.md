@@ -65,4 +65,18 @@ SQLite-3.54 database.db-> .quit
 - `UPDATE`文でデータの一部を更新し，`DELETE`文でレコードを削除すること．
 - `WHERE`句を付け忘れた場合に何が起こるかを確認し，注意点としてまとめること．
 
+<img width="320" height="263" alt="image" src="https://github.com/user-attachments/assets/24497a2d-f363-4790-a117-7ed2b7f13df9" />
 
+上がUPDATE, 下がDELETE
+
+WHEREで行の場所指定を行っている。
+
+emailをWHEREなしでやったとき
+
+<img width="346" height="42" alt="image" src="https://github.com/user-attachments/assets/3676d2d1-a718-4953-b780-c094cdc1c462" />
+
+このSQLには WHERE 句がないので、本来は全ユーザのメールアドレスを同じ miyu@false.com に変更しようとする。
+
+でも、今回のテーブルには UNIQUE 制約が設定されているため、メールアドレスの重複が許されない。
+
+ちなみにWHERE句なしでDELETEをすると全部消えるので注意。
