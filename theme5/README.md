@@ -1,4 +1,48 @@
-テーマ5
+# テーマ5：データベースとの連携
 
+
+### 50. データベースとは何か
+
+- データベースおよびRDBMSについて調査し，主要な特徴や用途を200字程度でまとめること．
+
+
+
+### 51. SQLiteを用いたデータベースの作成
+
+- SQLiteのコマンドラインツール（`sqlite3`コマンド）をインストールし，空のデータベースファイルを作成すること．
+- `.tables`コマンドでテーブル一覧を表示すること．
+- GUIで中身を確認したい場合は，DB Browser for SQLiteやVS Codeの拡張機能を使ってもよい．
+
+
+```
+PS C:\Users\miyu_\web-service-100knock-2026\theme5> sqlite3 database.db
+SQLite version 3.54.1 2026-10-16 14:45:20
+Enter ".help" for usage hints.
+SQLite-3.54 database.db-> .tables
+SQLite-3.54 database.db-> .quit
+```
+
+中身が空っぽだからなにも返ってこない。
+
+
+### 52. SQLでテーブルを作成
+
+- 任意のデータ構造（例：ユーザ情報，商品情報等）を想定し，`CREATE TABLE`文でテーブルを作成すること．
+- カラム名・型を工夫し，`PRIMARY KEY`，`NOT NULL`，`UNIQUE`などの制約を適切に設定すること．
+
+
+---
+
+### 53. レコードの追加・検索
+
+- `INSERT INTO`文でデータを追加し，`SELECT`文で検索すること．
+
+
+---
+
+### 54. レコードの更新・削除
+
+- `UPDATE`文でデータの一部を更新し，`DELETE`文でレコードを削除すること．
+- `WHERE`句を付け忘れた場合に何が起こるかを確認し，注意点としてまとめること．
 
 
