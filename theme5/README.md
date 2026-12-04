@@ -13,6 +13,7 @@
 - `.tables`コマンドでテーブル一覧を表示すること．
 - GUIで中身を確認したい場合は，DB Browser for SQLiteやVS Codeの拡張機能を使ってもよい．
 
+解答
 
 ```
 PS C:\Users\miyu_\web-service-100knock-2026\theme5> sqlite3 database.db
@@ -29,6 +30,8 @@ SQLite-3.54 database.db-> .quit
 
 - 任意のデータ構造（例：ユーザ情報，商品情報等）を想定し，`CREATE TABLE`文でテーブルを作成すること．
 - カラム名・型を工夫し，`PRIMARY KEY`，`NOT NULL`，`UNIQUE`などの制約を適切に設定すること．
+
+解答
 
 ユーザデータで作った。CREATE TABLEでテーブル作成
 
@@ -47,6 +50,7 @@ SQLite-3.54 database.db-> .quit
 
 - `INSERT INTO`文でデータを追加し，`SELECT`文で検索すること．
 
+解答
 - INSERT INTO "テーブル名" (項目名)：テータ追加
 - VALUEで各値を入れていく。'(シングルクオーテーション)を使わないとエラーが起きることがある。
 - SELECT * FROM userdata;：usserdataというテーブルから*(全てのデータ)を選択して表示
