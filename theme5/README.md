@@ -30,6 +30,16 @@ SQLite-3.54 database.db-> .quit
 - 任意のデータ構造（例：ユーザ情報，商品情報等）を想定し，`CREATE TABLE`文でテーブルを作成すること．
 - カラム名・型を工夫し，`PRIMARY KEY`，`NOT NULL`，`UNIQUE`などの制約を適切に設定すること．
 
+ユーザデータで作った。CREATE TABLEでテーブル作成
+
+- id INTEGER PRIMARY KEY：整数型の主キー
+- NOT NULL：空欄禁止
+- UNIQUE：重複禁止
+
+.tableで作ったテーブル名が、.scheme "テーブル名"でテーブルデータが出てくる。
+
+<img width="406" height="239" alt="image" src="https://github.com/user-attachments/assets/01cd18f6-ac35-4377-a481-cd79bbfa2880" />
+
 
 ---
 
