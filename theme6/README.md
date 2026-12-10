@@ -44,6 +44,11 @@
 - サーバサイドコード（Node.js＋Express＋DB連携）
 - 動作確認（登録リクエスト例とDB登録例）のスクリーンショット
 
+コードは63のフォルダ内にあります。
+
+上：成功。下：失敗(名前がすでに登録されているから重複不可)
+<img width="587" height="444" alt="image" src="https://github.com/user-attachments/assets/2eb33794-1245-469d-9a01-751617125958" />
+
 
 
 
