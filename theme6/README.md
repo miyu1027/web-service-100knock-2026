@@ -183,9 +183,11 @@ db.run(`
 ```
 
 上：成功。下：失敗(名前がすでに登録されているから重複不可)
+
 <img width="587" height="444" alt="image" src="https://github.com/user-attachments/assets/2eb33794-1245-469d-9a01-751617125958" />
 
 データベースに登録されているか確認
+
 <img width="569" height="209" alt="image" src="https://github.com/user-attachments/assets/5c478a05-35f8-4460-a6eb-2ce2d428b6a2" />
 
 
